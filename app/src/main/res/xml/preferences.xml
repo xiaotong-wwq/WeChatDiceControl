@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference
+        app:key="dice_control_enabled"
+        app:title="启用骰子控制"
+        app:summary="控制微信骰子表情的点数"
+        app:defaultValue="true" />
+    <SwitchPreference
+        app:key="dice_random_mode"
+        app:title="随机模式"
+        app:summary="骰子点数随机生成"
+        app:defaultValue="false" />
+    <ListPreference
+        app:key="dice_value"
+        app:title="骰子点数"
+        app:summary="选择要固定的点数"
+        app:entries="@array/dice_values"
+        app:entryValues="@array/dice_values"
+        app:defaultValue="6" />
+</PreferenceScreen>

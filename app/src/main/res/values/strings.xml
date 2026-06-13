@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">微信骰子控制</string>
+    <string name="dice_value_label">骰子点数</string>
+    <string name="enable_label">启用控制</string>
+    <string name="random_label">随机模式</string>
+    <string name="notification_title">骰子控制已激活</string>
+    <string name="notification_text">当前点数: %d</string>
+    <string name="status_active">已激活 - 点数: %d</string>
+    <string name="status_inactive">未激活</string>
+    <string name="status_random">随机模式 - 点数随机</string>
+    <string name="xposed_description">微信骰子表情控制模块</string>
+    <string name="toast_activated">骰子控制已激活，点数: %d</string>
+    <string name="toast_deactivated">骰子控制已关闭</string>
+    <string name="toast_random">随机模式已开启</string>
+    <string name="settings_saved">设置已保存</string>
+    <string name="wechat_required">请在Xposed中勾选微信</string>
+    <string name="xposed_not_active">Xposed框架未激活</string>
+    <string name="hook_success">Hook成功: %s</string>
+    <string name="hook_failed">Hook失败: %s</string>
+</resources>

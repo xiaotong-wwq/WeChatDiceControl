@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xposed>
+    <name>微信骰子控制</name>
+    <description>控制微信骰子表情的点数，支持固定点数和随机模式</description>
+    <version>1.0</version>
+    <author>DiceControl</author>
+    <xposedminversion>82</xposedminversion>
+    <scope>com.tencent.mm</scope>
+</xposed>

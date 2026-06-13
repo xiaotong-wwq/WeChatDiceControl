@@ -1,0 +1,2 @@
+-keep class com.dicecontrol.XposedHook { *; }
+-keep class com.dicecontrol.DiceModule { *; }
